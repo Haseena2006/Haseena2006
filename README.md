@@ -1,7 +1,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Haseena%20Fathim&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Developer%20%7C%20Backend%20%26%20Full%20Stack%20Development&descAlignY=60&descSize=16" width="100%" alt="Haseena Fathim Profile Banner"/>
 
 <h1>Hi, I'm Haseena Fathim 👋</h1>
 
