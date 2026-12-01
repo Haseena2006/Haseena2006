@@ -1,13 +1,14 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=210&section=header&text=Haseena%20Fathim&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Developer%20%7C%20Backend%20%26%20Full%20Stack%20Development&descAlignY=60&descSize=16" width="100%" alt="Haseena Fathim Profile Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Haseena%20Fathim&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Developer%20%7C%20Backend%20%26%20Full%20Stack%20Development&descAlignY=60&descSize=16" width="100%" alt="Haseena Fathim Profile Banner"/>
 
-<h1>Hi, I'm Haseena Fathim</h1>
-<h3>Java Developer | Spring Boot | Full Stack Development</h3>
+<h1>Hi, I'm Haseena Fathim 👋</h1>
+
+<h3>Java Developer | Spring Boot | Backend & Full Stack Development</h3>
 
 <p>
-Building backend applications, designing REST APIs, and developing practical software solutions.
+Building practical applications with Java, developing REST APIs, and creating reliable software solutions.
 </p>
 
 <a href="https://linkedin.com/in/hasee2006">
@@ -22,7 +23,7 @@ Building backend applications, designing REST APIs, and developing practical sof
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Haseena2006&label=PROFILE%20VIEWS&color=EF93C4&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Haseena2006&label=PROFILE%20VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
@@ -30,20 +31,22 @@ Building backend applications, designing REST APIs, and developing practical sof
 
 ## About Me
 
-I am a Computer Science and Engineering graduate-in-progress focused on **Java Development, Backend Engineering, and Full Stack Application Development**.
+I am a Computer Science and Engineering student focused on **Java Development, Backend Engineering, and Full Stack Application Development**.
 
-I have hands-on project experience building web applications using Java, Spring Boot, React.js, and relational databases. My development interests include designing RESTful APIs, implementing application security, managing persistent data, and structuring maintainable backend services.
+I have hands-on experience building web applications using Java, Spring Boot, React.js, and relational databases. I enjoy developing backend services, designing REST APIs, implementing authentication and authorization, and connecting applications with databases.
 
-I focus on understanding how applications work across the frontend, backend, and database layers rather than treating them as separate components.
+My approach to development focuses on understanding application workflows, writing structured code, solving practical problems, and continuously improving my technical skills.
 
-- Developing backend applications with Java and Spring Boot.
-- Building REST APIs and integrating frontend applications with backend services.
-- Working with Spring Data JPA, Spring Security, and relational databases.
-- Implementing authentication, authorization, validation, and CRUD workflows.
-- Using Git, GitHub, Postman, and Maven in development workflows.
-- Continuously improving problem-solving and software engineering skills.
+- Developing backend applications using Java and Spring Boot.
+- Building RESTful APIs and integrating frontend applications.
+- Working with Spring Data JPA, Spring Security, and Hibernate.
+- Implementing CRUD operations, validation, and exception handling.
+- Developing role-based application workflows.
+- Working with PostgreSQL and MySQL databases.
+- Using Git, GitHub, Postman, and Maven.
+- Interested in backend engineering and full-stack application development.
 
-**Career Objective:** To begin my career as a Java Developer or Software Engineer, contribute to real-world development projects, and grow through continuous technical learning.
+**Career Goal:** To start my career as a Java Developer or Software Engineer and contribute to building practical, maintainable software applications.
 
 **Location:** Tamil Nadu, India  
 **Availability:** January 2027
@@ -68,7 +71,7 @@ I focus on understanding how applications work across the frontend, backend, and
 
 ### Databases
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Database Technologies"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases"/>
 
 ### Tools & Platforms
 
@@ -76,17 +79,18 @@ I focus on understanding how applications work across the frontend, backend, and
 
 </div>
 
-### Core Competencies
+### Technical Competencies
 
-| Category | Technologies and Concepts |
+| Category | Skills |
 |---|---|
 | Programming | Java, Python, JavaScript, C |
 | Backend | Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate |
 | Frontend | React.js, HTML5, CSS3, JavaScript, Thymeleaf |
-| Databases | PostgreSQL, MySQL, MongoDB |
-| API Development | REST APIs, CRUD Operations, API Testing |
+| Database | PostgreSQL, MySQL, MongoDB |
+| API Development | REST APIs, CRUD Operations, API Integration |
 | Security | JWT Authentication, Role-Based Authorization |
-| Tools | Git, GitHub, Postman, Maven, IntelliJ IDEA |
+| Testing | JUnit, Mockito, MockMvc, Postman |
+| Tools | Git, GitHub, Maven, IntelliJ IDEA, VS Code |
 | Fundamentals | OOP, Data Structures, DBMS, Exception Handling |
 
 ---
@@ -97,21 +101,22 @@ I focus on understanding how applications work across the frontend, backend, and
 
 **Role-Based Product Management Application**
 
-**Technology Stack:** Java · Spring Boot · Spring Security · Spring Data JPA · Thymeleaf · PostgreSQL
+**Tech Stack:** Java · Spring Boot · Spring Security · Spring Data JPA · Thymeleaf · PostgreSQL
 
-Developed a product administration application with separate ADMIN and USER roles, focusing on secure access control and structured backend development.
+Developed a product administration application with separate ADMIN and USER roles, focusing on secure access control, backend architecture, and database management.
 
-**Key Implementations**
-- Implemented product creation, retrieval, updating, and deletion.
-- Developed search, category filtering, sorting, and pagination.
-- Configured role-based access for administrative and user operations.
-- Used DTOs to structure request and response data.
-- Implemented input validation and centralized exception handling.
-- Added automated tests using JUnit, Mockito, and MockMvc.
+**Key Features**
+- Product creation, retrieval, updating, and deletion.
+- Product search and category filtering.
+- Sorting and pagination.
+- Role-based authorization for ADMIN and USER.
+- DTO-based request and response handling.
+- Input validation and centralized exception handling.
+- Unit and application testing using JUnit, Mockito, and MockMvc.
 
-<div>
+<div align="left">
 <a href="https://github.com/Haseena2006/product-admin-system">
-<img src="https://img.shields.io/badge/Source%20Code-View%20Repository-181717?style=for-the-badge&logo=github" alt="Product Admin System Repository"/>
+<img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Product Admin System"/>
 </a>
 </div>
 
@@ -121,20 +126,21 @@ Developed a product administration application with separate ADMIN and USER role
 
 **Full Stack E-Commerce Application**
 
-**Technology Stack:** Java · Spring Boot · React.js · MySQL · JWT
+**Tech Stack:** Java · Spring Boot · React.js · MySQL · JWT
 
-Developed an e-commerce application that connects customer-facing shopping workflows with backend product and order management.
+Developed a full-stack e-commerce application that supports customer shopping workflows and administrative product management.
 
-**Key Implementations**
-- Implemented JWT-based authentication and authorization.
-- Developed product and category management.
-- Built shopping cart and wishlist functionality.
-- Implemented checkout and order history workflows.
-- Developed administrative product management features.
+**Key Features**
+- JWT-based authentication and authorization.
+- Product and category management.
+- Shopping cart and wishlist functionality.
+- Checkout workflow.
+- Order history management.
+- Administrative product management.
 
-<div>
+<div align="left">
 <a href="https://github.com/Haseena2006/NovaCart">
-<img src="https://img.shields.io/badge/Source%20Code-View%20Repository-181717?style=for-the-badge&logo=github" alt="NovaCart Repository"/>
+<img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="NovaCart"/>
 </a>
 </div>
 
@@ -142,22 +148,23 @@ Developed an e-commerce application that connects customer-facing shopping workf
 
 ### 03. Northlight Academy
 
-**Role-Based Learning Management System**
+**Learning Management System**
 
-**Technology Stack:** Java · Spring Boot · React.js · PostgreSQL · JWT · Flyway
+**Tech Stack:** Java · Spring Boot · React.js · PostgreSQL · JWT · Flyway
 
-Developed a learning management platform supporting student, instructor, and administrator workflows.
+Developed a role-based learning management platform designed to support students, instructors, and administrators.
 
-**Key Implementations**
-- Structured application access around Student, Instructor, and Admin roles.
-- Developed course and lesson management functionality.
-- Implemented authentication and authorization.
-- Used PostgreSQL for persistent application data.
-- Used Flyway for database migration management.
+**Key Features**
+- Student, Instructor, and Admin roles.
+- Course management functionality.
+- Lesson management functionality.
+- Authentication and authorization.
+- PostgreSQL database integration.
+- Database migration management using Flyway.
 
-<div>
+<div align="left">
 <a href="https://github.com/Haseena2006/Northlight-Academy">
-<img src="https://img.shields.io/badge/Source%20Code-View%20Repository-181717?style=for-the-badge&logo=github" alt="Northlight Academy Repository"/>
+<img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Northlight Academy"/>
 </a>
 </div>
 
@@ -167,19 +174,20 @@ Developed a learning management platform supporting student, instructor, and adm
 
 **Course Registration and Management System**
 
-**Technology Stack:** Java · Spring Boot · React.js · PostgreSQL · REST APIs
+**Tech Stack:** Java · Spring Boot · React.js · PostgreSQL · REST APIs
 
 Developed a course registration application with separate staff and student workflows.
 
-**Key Implementations**
-- Developed staff-side course management functionality.
-- Implemented student registration and course viewing workflows.
-- Connected frontend components with backend services.
-- Used PostgreSQL for application data management.
+**Key Features**
+- Staff-side course management.
+- Student registration workflow.
+- Course viewing functionality.
+- Frontend and backend integration.
+- PostgreSQL database management.
 
-<div>
+<div align="left">
 <a href="https://github.com/Haseena2006/course-registration">
-<img src="https://img.shields.io/badge/Source%20Code-View%20Repository-181717?style=for-the-badge&logo=github" alt="CourseHub Repository"/>
+<img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="CourseHub"/>
 </a>
 </div>
 
@@ -187,20 +195,21 @@ Developed a course registration application with separate staff and student work
 
 ### 05. QuickCart Analytics
 
-**Retail Sales Analytics and Dashboard**
+**Retail Sales Analytics Dashboard**
 
-**Technology Stack:** IBM Cognos Analytics · CSV · Data Analysis · Data Visualization
+**Tech Stack:** IBM Cognos Analytics · CSV · Data Analysis · Data Visualization
 
-Worked on retail sales data exploration and business reporting through analytical dashboards.
+Worked on retail sales data exploration and dashboard development to present business-related insights.
 
-**Key Implementations**
-- Explored retail sales data to identify business insights.
-- Created visual reports and dashboards using IBM Cognos Analytics.
-- Presented analytical information through structured visualizations.
+**Key Features**
+- Retail sales data exploration.
+- Data visualization and reporting.
+- Dashboard development using IBM Cognos Analytics.
+- Business information presentation through visual reports.
 
-<div>
+<div align="left">
 <a href="https://github.com/Haseena2006/Quickcart-Analysis">
-<img src="https://img.shields.io/badge/Source%20Code-View%20Repository-181717?style=for-the-badge&logo=github" alt="QuickCart Analytics Repository"/>
+<img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="QuickCart Analytics"/>
 </a>
 </div>
 
@@ -212,8 +221,12 @@ Worked on retail sales data exploration and business reporting through analytica
 
 SCAD College of Engineering and Technology
 
-- CGPA: 8.3 / 10
-- Academic Period: 2023–2027
+| Academic Details | Information |
+|---|---|
+| Degree | B.E. Computer Science and Engineering |
+| Institution | SCAD College of Engineering and Technology |
+| Academic Period | 2023–2027 |
+| CGPA | 8.3 / 10 |
 
 ---
 
@@ -224,15 +237,19 @@ SCAD College of Engineering and Technology
 
 ---
 
-## Current Learning & Development Focus
+## Current Learning Focus
 
-| Focus Area | Learning Direction |
+<div align="center">
+
+| Area | Focus |
 |---|---|
-| Java Development | Core Java, OOP, Collections, DSA |
-| Backend Engineering | Spring Boot, REST API design, Spring Security |
-| Database Development | PostgreSQL, MySQL, JPA |
-| Full Stack Development | React.js and backend integration |
-| Software Engineering | Clean code, application architecture, testing |
+| Java | Core Java, OOP, Collections, Data Structures |
+| Backend | Spring Boot, REST APIs, Spring Security |
+| Database | PostgreSQL, MySQL, Spring Data JPA |
+| Frontend | React.js and API Integration |
+| Software Engineering | Clean Code, Testing, Application Architecture |
+
+</div>
 
 ---
 
@@ -269,14 +286,14 @@ SCAD College of Engineering and Technology
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Haseena2006/Haseena2006/output/github-contribution-grid-snake-dark.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Haseena2006/Haseena2006/output/github-contribution-grid-snake.svg"/>
-<img src="https://raw.githubusercontent.com/Haseena2006/Haseena2006/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Haseena2006/Haseena2006/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
 </picture>
 
 </div>
 
 ---
 
-## Let's Connect
+## Connect With Me
 
 <div align="center">
 
@@ -285,7 +302,7 @@ SCAD College of Engineering and Technology
 </a>
 
 <a href="mailto:haseenafathimmohideen@gmail.com">
-<img src="https://img.shields.io/badge/Email-haseenafathimmohideen%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <a href="https://github.com/Haseena2006">
@@ -296,7 +313,7 @@ SCAD College of Engineering and Technology
 
 **Open to entry-level Java Developer and Software Engineer opportunities from January 2027.**
 
-I welcome opportunities to learn, collaborate, and contribute to meaningful software projects.
+Let's connect, collaborate, and build meaningful software solutions.
 
 </div>
 
@@ -306,9 +323,10 @@ I welcome opportunities to learn, collaborate, and contribute to meaningful soft
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" width="100%" alt="Footer Banner"/>
 
-**Building skills through projects. Growing through continuous learning.**
+**Learn Continuously · Build Consistently · Grow Professionally**
 
 </div>
+
 
 
 
